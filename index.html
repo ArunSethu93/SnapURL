@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Shortener</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>🔗 URL Shortener</h1>
+            <p class="subtitle">Paste your long URL and get a short link</p>
+            
+            <div class="input-group">
+                <input 
+                    type="url" 
+                    id="urlInput" 
+                    placeholder="https://example.com/your-long-url"
+                    autocomplete="off"
+                >
+                <button id="shortenBtn">Shorten</button>
+            </div>
+            
+            <div id="result" class="result hidden">
+                <div class="result-header">✨ Your short URL:</div>
+                <div class="short-url-container">
+                    <input type="text" id="shortUrl" readonly>
+                    <button id="copyBtn">Copy</button>
+                </div>
+                <div class="stats-link">
+                    <a href="#" id="statsLink">View Statistics →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div id="statsSection" class="card stats-card hidden">
+            <h2>📊 Statistics</h2>
+            <div id="statsContent"></div>
+        </div>
+        
+        <div class="card recent-card">
+            <h2>📝 Recent URLs</h2>
+            <div id="recentUrls" class="recent-list"></div>
+        </div>
+    </div>
+    
+    <div id="toast" class="toast hidden"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
